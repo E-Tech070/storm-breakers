@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storm Breakers | Dance Crew</title>
+  <meta name="description" content="Storm Breakers — an electrifying dance crew bringing energy, artistry, and unforgettable performances to stages worldwide. Book us for your next event." />
+  <meta property="og:title" content="Storm Breakers | Dance Crew" />
+  <meta property="og:description" content="Book Storm Breakers for high-energy performances, battles, and stage shows." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://kit.fontawesome.com/0a9baa05e8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Loading screen -->
+  <div class="loader" id="loader">
+    <div class="loader-text">STORM BREAKERS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+  <img src="./images/logo.jpg" alt="Storm Breakers logo" class="logo-img" />
+ 
+  <span class="logo-text">STORM BREAKERS</span>
+</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#performances" class="nav-link">Performances</a></li>
+        <li><a href="#crew" class="nav-link">Crew</a></li>
+        <li><a href="#videos" class="nav-link">Videos</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+
+        <li><a href="#book" class="nav-link nav-link-cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div class="hero-media">
+       <video autoplay muted loop playsinline src="./images/hero.mp4"></video> 
+      <img src="./images/hero-performance.jpg" alt="Storm Breakers performing on stage" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline reveal">Energy. Art. Entertainment.</p>
+      <h1 class="hero-title reveal">
+        <span class="outline">STORM</span>
+        <span class="solid">BREAKERS</span>
+        <span class="outline">Academy</span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        A powerhouse dance crew turning every stage into an unforgettable experience.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#book" class="btn btn-primary">Book the Crew</a>
+        <a href="#videos" class="btn btn-outline">Watch Reel</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- Stats -->
+  <section class="stats section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-label">Shows Performed</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-number" data-target="18">0</div>
+          <div class="stat-label">Competitions</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-number" data-target="8">0</div>
+          <div class="stat-label">Cities Toured</div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-number" data-target="12">0</div>
+          <div class="stat-label">Crew Members</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Services -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-kicker">What we bring</p>
+      <h2 class="section-title">The Vibe Architects</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-image">
+          <img src="images/stage.jpeg" alt="Stage performance" />
+          <span class="service-icon">🎤</span>
+        </div>
+        <h3 class="service-title">Stage Performances</h3>
+        <p class="service-body">High-energy choreographed shows that command the stage and leave the crowd breathless.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-image">
+          <img src="images/crew1.jpeg" alt="Battle competition" />
+          <span class="service-icon">⚡</span>
+        </div>
+        <h3 class="service-title">Battle Crew</h3>
+        <p class="service-body">Competition-ready routines built to dominate battles and win championships.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-image">
+          <img src="images/work-shop.jpeg" alt="Workshop" />
+          <span class="service-icon">🔥</span>
+        </div>
+        <h3 class="service-title">Workshops</h3>
+        <p class="service-body">Hands-on sessions teaching technique, freestyle, and crew chemistry to all levels.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img src="images/crew.jpeg" alt="Storm Breakers crew portrait" />
+          <div class="about-accent">EST. 2018</div>
+        </div>
+        <div class="about-content reveal">
+          <h2 class="section-title">We don't just dance.<br /><span class="accent">We break the storm.</span></h2>
+          <p class="section-body">
+            Born from the underground battle scene, Storm Breakers has grown into one of the most electrifying dance crews on the stage today. We fuse breakdance, hip-hop, street styles, and theatrical performance into shows that leave audiences breathless.
+          </p>
+          <p class="section-body">
+            From local competitions to international festivals, our mission is simple: turn every performance into a moment people can't stop talking about.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <span class="feature-icon">★</span>
+              <span>High-energy stage shows</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">★</span>
+              <span>Custom routines for brands & events</span>
+            </div>
+            <div class="feature">
+              <span class="feature-icon">★</span>
+              <span>Workshops & crew battles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performances / Gallery -->
+  <section class="performances section" id="performances">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-kicker">Live on stage</p>
+        <h2 class="section-title">Performance Gallery</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="images/gallery-action.jpg" alt="Breakdancer mid-air freeze" />
+          <div class="gallery-caption">
+            <span>Battle of the Year</span>
+            <span>2024</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/crew.jpeg" alt="Crew performing under red lights" />
+          <div class="gallery-caption">
+            <span>World Tour</span>
+            <span>2023</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/logo.jpg" alt="Storm Breakers crew" />
+          <div class="gallery-caption">
+            <span>Press Shoot</span>
+            <span>2024</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal gallery-tall">
+          <img src="images/white-clothes3.jpeg" alt="Dancer in action" />
+          <div class="gallery-caption">
+            <span>Festival Main Stage</span>
+            <span>2023</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/crew-gloves.jpeg" alt="Performance moment" />
+          <div class="gallery-caption">
+            <span>Corporate Event</span>
+            <span>2024</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/white-clothes-crew.jpeg" alt="Crew backstage" />
+          <div class="gallery-caption">
+            <span>Behind the Scenes</span>
+            <span>2023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section class="videos section" id="videos">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-kicker">Watch us move</p>
+        <h2 class="section-title">Latest Videos</h2>
+      </div>
+            <div class="video-grid">
+       <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/black-shirt-dance.mp4" poster="images/hero-performance.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Storm Breakers — 2024 Reel</h3>
+          <p class="video-meta">2:01 • Showcase</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/black-stage-performance1.mp4" poster="images/gallery-action.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Battle Night Finals</h3>
+          <p class="video-meta">2:18 • Battle</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/music-video.mp4" poster="images/crew-portrait.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Music Video</h3>
+          <p class="video-meta">2:17 • Documentary</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/Stage-performance.mp4" poster="images/hero-performance.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Stage Performance</h3>
+          <p class="video-meta">0:40 • Showcase</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/street-perfomance.mp4" poster="images/gallery-action.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Street Performance</h3>
+          <p class="video-meta">2:18 • Battle</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/the-crew.mp4" poster="images/crew-portrait.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Meet the Crew</h3>
+          <p class="video-meta">1:07 • Documentary</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+         <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/award-night.mp4" poster="images/hero-performance.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Award Night - 2022awaa </h3>
+          <p class="video-meta">0:25 • Showcase</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/rehearsal.mp4" poster="images/gallery-action.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Rehearsal</h3>
+          <p class="video-meta">0:49 • Battle</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+        <div class="video-card reveal">
+
+          <div class="video-thumb">
+            <video src="images/stunt.mp4" poster="images/crew-portrait.jpg" muted loop playsinline autoplay></video>
+            <button class="play-btn" aria-label="Play video">
+              <span class="play-icon">▶</span>
+            </button>
+          </div>
+          <h3 class="video-title">Stunt</h3>
+          <p class="video-meta">0:05 • Documentary</p>
+          <a class="tiktok-btn" href="https://www.tiktok.com/@stormbreakersgangacademy" target="_blank" rel="noopener">Watch more on TikTok</a>
+
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crew -->
+  <section class="crew section" id="crew">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-kicker">The people</p>
+        <h2 class="section-title">Meet the Crew</h2>
+      </div>
+      <div class="crew-grid">
+        <div class="crew-member reveal">
+          <div class="member-photo">
+            <!-- Replace with individual member photos -->
+            <img src="images/crew-portrait.jpg" alt="Member 1" />
+          </div>
+          <h3 class="member-name">Alex "Thunder" Cole</h3>
+          <p class="member-role">Founder / Lead Choreographer</p>
+        </div>
+        <div class="crew-member reveal">
+          <div class="member-photo">
+            <img src="images/crew-portrait.jpg" alt="Member 2" />
+          </div>
+          <h3 class="member-name">Maya "Spark" Johnson</h3>
+          <p class="member-role">B-Girl / Freestyle</p>
+        </div>
+        <div class="crew-member reveal">
+          <div class="member-photo">
+            <img src="images/crew-portrait.jpg" alt="Member 3" />
+          </div>
+          <h3 class="member-name">Jaden "Flash" Reyes</h3>
+          <p class="member-role">Power Moves / Popping</p>
+        </div>
+        <div class="crew-member reveal">
+          <div class="member-photo">
+            <img src="images/crew-portrait.jpg" alt="Member 4" />
+          </div>
+          <h3 class="member-name">Tia "Wave" Brooks</h3>
+          <p class="member-role">Hip-Hop / House</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors / Partners -->
+  <section class="sponsors section" id="sponsors">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-kicker">Backed by</p>
+        <h2 class="section-title">Partners & Sponsors</h2>
+      </div>
+      <div class="sponsors-grid reveal">
+        <div class="sponsor-logo">RED BULL</div>
+        <div class="sponsor-logo">NIKE</div>
+        <div class="sponsor-logo">ADOBE</div>
+        <div class="sponsor-logo">SPOTIFY</div>
+        <div class="sponsor-logo">GO PRO</div>
+      </div>
+      <div class="sponsor-cta reveal">
+        <p>Want to partner with the next movement?</p>
+        <a href="#book" class="btn btn-outline">Become a Sponsor</a>
+      </div>
+    </div>
+  </section>
+
+ 
+<!-- CTA Banner -->
+<section class="cta-banner section" id="cta">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <p class="cta-quote">"We don't follow the party. We are the party."</p>
+      <h2 class="cta-title">Book the Magic</h2>
+      <p class="cta-body">Ready to elevate your event? Get in touch now and secure the best crew in the industry.</p>
+      <a href="https://wa.me/2347014960290" class="btn btn-primary cta-btn" target="_blank" rel="noopener">
+        <span><i class="fa-brands fa-whatsapp" style="color: rgb(99, 230, 108);"></i></span> WhatsApp +234 701 496 0290
+
+      </a>
+    </div>
+  </div>
+</section>
+
+ <!-- Bookings / Contact -->
+  <section class="book section" id="book">
+    <div class="container">
+      <div class="book-grid">
+        <div class="book-content reveal">
+          <p class="section-kicker">Bring the storm</p>
+          <h2 class="section-title">Book Storm Breakers</h2>
+          <p class="section-body">
+            Looking for a show-stopping performance, a brand activation, a workshop, or a battle crew? Tell us what you have in mind and we'll make it unforgettable.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:book@stormbreakers.com" class="contact-link">book@stormbreakers.com</a>
+            <a href="tel:+2347014960290" class="contact-link">+234 701 496 0290</a>
+            <div class="socials">
+              <a href="#" class="social" aria-label="Instagram"><i class="fa-brands fa-instagram" style="color: rgb(241, 15, 15);"></i></a>
+              <a href="#" class="social" aria-label="TikTok"><i class="fa-brands fa-tiktok" style="color: rgb(249, 5, 5);"></i></a>
+              <a href="#" class="social" aria-label="YouTube"><i class="fa-brands fa-youtube" style="color: rgb(247, 8, 8);"></i></a>
+            </div>
+          </div>
+        </div>
+        <form class="book-form reveal" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="eventType">Event Type</label>
+            <select id="eventType" name="eventType" required>
+              <option value="" disabled selected>Select one</option>
+              <option value="stage">Stage Performance</option>
+              <option value="battle">Battle / Competition</option>
+              <option value="workshop">Workshop</option>
+              <option value="brand">Brand / Campaign</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your event</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Date, location, audience size, vision..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Booking Request</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+           <a href="#home" class="logo">
+  <img src="./images/logo.jpg" alt="Storm Breakers logo" class="logo-img" />
+ 
+  <span class="logo-text">STORM BREAKERS</span>
+</a>
+         
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#performances">Performances</a>
+          <a href="#crew">Crew</a>
+          <a href="#videos">Videos</a>
+          <a href="#services">Services</a>
+          <a href="#book">Book</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Storm Breakers. All rights reserved.</p>
+        <p class="made-by">Built for the stage.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="modal" id="videoModal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close video">&times;</button>
+      <div class="modal-video">
+        <iframe id="modalIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
